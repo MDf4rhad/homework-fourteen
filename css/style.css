@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+
+.btn {
+  /* Red gradient background (left to right) */
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  
+  /* Text and layout */
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  
+  /* Borders and shadows */
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(255, 75, 43, 0.35);
+  
+  /* Interaction */
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 75, 43, 0.5);
+}
+
+/* Click (active) effect */
+.btn:active {
+  transform: translateY(0);
+}
+.box{
+    margin-top: 20px;
+    height: 300px;
+    width: 300px;
+    background: #ff4b2b;
+}
