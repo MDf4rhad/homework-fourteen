@@ -1,8 +1,9 @@
 $("#darkBtn").click(function(){
-    $("body").css("background-color", "black")
+    $("body").css("background-color", "#000")
+    $("#bangladesh").css("color", "white")
 });
 $("#lightBtn").click(function(){
-    $("body").css("background-color", "pink")
+    $("body").css("background-color", "deeppink")
 });
 $("#hideBtn").click(function(){
     $(".box").hide(2000);
